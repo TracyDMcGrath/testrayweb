@@ -1,4 +1,4 @@
-#include <raylib.h>
+#include "raylib.h"
 
 int main(void) {
   InitWindow(800, 600, "Let's See");
@@ -8,6 +8,8 @@ int main(void) {
     BeginDrawing();
 
     ClearBackground(RAYWHITE);
+
+    DrawText("Howdy", 100, 100, 20, GREEN);
 
     EndDrawing();
   }
